@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Sniglet&display=swap");
+
 /* Modern Navbar */
 .modern-navbar {
   position: fixed;
@@ -34,6 +36,7 @@
   text-decoration: none;
   font-size: 1.8rem;
   font-weight: 700;
+  z-index: 1001;
 }
 
 .brand-text {
@@ -100,6 +103,7 @@
   font-weight: 600;
   transition: all 0.3s ease;
   border: none;
+  display: inline-block;
 }
 
 .cta-button::after {
@@ -151,6 +155,7 @@
   padding: 100px 40px 40px;
   transition: right 0.3s ease;
   overflow-y: auto;
+  z-index: 1000;
 }
 
 .mobile-menu.active {
@@ -167,24 +172,34 @@
   margin: 0;
 }
 
+.mobile-menu .nav-menu li {
+  margin: 0;
+}
+
 .mobile-menu .nav-menu a {
   color: #e5e7eb;
   text-decoration: none;
   font-size: 1.1rem;
   font-weight: 500;
   transition: all 0.3s ease;
+  display: block;
 }
 
-.mobile-menu .nav-menu a:hover,
-.mobile-menu .nav-menu a.active {
+.mobile-menu .nav-menu a:not(.cta-button):hover,
+.mobile-menu .nav-menu a:not(.cta-button).active {
   color: #a78bfa;
   transform: translateX(10px);
+}
+
+.mobile-menu .nav-menu a:not(.cta-button)::after {
+  display: none;
 }
 
 .mobile-menu .cta-button {
   display: inline-block;
   text-align: center;
   margin-top: 20px;
+  width: 100%;
 }
 
 /* Responsive */
