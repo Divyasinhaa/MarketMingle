@@ -1,6 +1,6 @@
 import React from "react";
 import "./App.scss";
-import {BrowserRouter, Routes,Route , Router} from "react-router-dom";
+import { Routes,Route} from "react-router-dom";
 import Home from "./components/Home/Home.js";
 import AboutUs from "./components/AboutUs/AboutUs.js";
 import ContactPage from "./components/OurServices/ContactPage.js";

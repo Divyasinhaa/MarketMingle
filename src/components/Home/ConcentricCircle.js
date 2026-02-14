@@ -1,7 +1,7 @@
-import React from 'react';
-import home1 from "../../assets/home-1.jpeg";
+
+
 import home5 from "../../assets/home-5.jpeg";
-import Navbar from '../Navbar';
+
 import './ConcentricCircle.css';
 
 const ConcentricCircle = ({ onClick }) => {
